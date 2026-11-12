@@ -1,11 +1,38 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Media.css">
     <title>Login</title>
 </head>
+
 <body>
-    
+
+    <form action="" method="post">
+        <h1>Login</h1>
+
+        <div class="campo">
+            <label for="user">User</label>
+            <input type="text" id="user" name="user" placeholder="Digite seu user" required>
+        </div>
+
+        <div class="campo">
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+        </div>
+
+        <label class="lembrar">
+            <input type="checkbox" name="lembrar"> Lembrar de mim
+        </label>
+
+        <button type="submit">Entrar</button>
+
+        <a href="#">Esqueci minha senha</a>
+    </form>
+
 </body>
+
 </html>

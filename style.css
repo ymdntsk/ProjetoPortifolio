@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background:
+        radial-gradient(circle at 20% 15%, rgba(200, 85, 61, 0.18), transparent 45%),
+        radial-gradient(circle at 80% 85%, rgba(125, 140, 90, 0.16), transparent 45%),
+        #1a1612;
+    color: #f2ebe3;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    background: rgba(48, 40, 33, 0.65);
+    backdrop-filter: blur(24px) saturate(140%);
+    -webkit-backdrop-filter: blur(24px) saturate(140%);
+    padding: 40px 32px;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    color: #fbf6ef;
+    margin-bottom: 6px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-size: 13px;
+    color: #a89b8c;
+    padding-left: 4px;
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 13px 14px;
+    background: rgba(26, 22, 18, 0.7);
+    color: #f2ebe3;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    font-size: 16px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input::placeholder {
+    color: #7a6e61;
+}
+
+input:focus {
+    outline: none;
+    border-color: #9bb07a;
+    box-shadow: 0 0 0 4px rgba(155, 176, 122, 0.22);
+}
+
+.lembrar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #a89b8c;
+    padding-left: 4px;
+}
+
+.lembrar input {
+    accent-color: #c8553d;
+    width: 16px;
+    height: 16px;
+}
+
+button {
+    padding: 14px;
+    background: #c8553d;
+    color: #fff8f0;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: #d4634b;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+a {
+    text-align: center;
+    font-size: 14px;
+    color: #9bb07a;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
