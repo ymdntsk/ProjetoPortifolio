@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Fundo claro usando o creme da paleta */
+    background-color: #F2E8CF;
+    color: #386641;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+form {
+    /* Cartão branco sólido e limpo, sem sombra e sem transparência */
+    background-color: #ffffff;
+    padding: 40px 32px;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 16px;
+    border: 2px solid #A7C957;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    color: #386641;
+    margin-bottom: 4px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #386641;
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 12px 14px;
+    background-color: #faf6ec;
+    color: #386641;
+    border: 1.5px solid #A7C957;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+input::placeholder {
+    color: #6A994E;
+    opacity: 0.7;
+}
+
+input:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #386641;
+}
+
+.lembrar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #6A994E;
+    cursor: pointer;
+}
+
+.lembrar input {
+    accent-color: #6A994E;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+button {
+    padding: 13px;
+    background-color: #6A994E;
+    color: #F2E8CF;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 4px;
+}
+
+button:hover {
+    background-color: #386641;
+}
+
+a {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: #BC4749;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

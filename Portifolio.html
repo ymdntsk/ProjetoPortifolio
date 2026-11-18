@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio — Isabelle Kayano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Styles/StylePortifolio.css">
+<link rel="stylesheet" href="Styles/style.css">
+<link rel="stylesheet" href="Styles/Media.css">
+</head>
+<body>
+<main>
+
+    <!-- Cartão de perfil principal -->
+    <article class="ContainerSobreImg" aria-label="Cartão de perfil">
+        <section class="conteudo-papel">
+
+            <header class="topo-perfil">
+                <hgroup class="info-perfil">
+                    <p class="hello">Hello! I am</p>
+                    <h1>Isabelle<br>Kayano</h1>
+                </hgroup>
+                <figure class="foto-perfil">
+                    <img src="img/Eu.png" alt="Foto de perfil de Isabelle Kayano">
+                </figure>
+            </header>
+
+            <section class="bloco" aria-labelledby="titulo-sobre">
+                <h2 id="titulo-sobre" class="titulo-sublinhado">Sobre Mim</h2>
+                <p class="texto-sobre">
+                    Olá! Sou Isabelle, estudante de Análise e Desenvolvimento de Sistemas (ADS) e aluna do SESI.
+                    Venho construindo uma base sólida em programação e tecnologia. Um dos meus principais diferenciais
+                    é a adaptabilidade: tenho facilidade para pensar rápido, improvisar soluções criativas diante de
+                    imprevistos e aprender novas ferramentas na prática.
+                </p>
+            </section>
+
+            <section class="bloco bloco-area" aria-labelledby="titulo-area">
+                <h2 id="titulo-area" class="titulo-sublinhado">Área de atuação</h2>
+                <p class="texto-area">Desenvolvimento Full Stack (Front-end &amp; Back-end)</p>
+            </section>
+
+        </section>
+    </article>
+
+    <!-- Coluna complementar (direita) -->
+    <aside class="ContainerDireita" aria-label="Qualificações e certificados">
+
+        <article class="janela" a>
+            <header class="janela-barra" >
+                <span class="ponto vermelho"></span>
+                <span class="ponto amarelo"></span>
+                <span class="ponto verde"></span>
+            </header>
+
+            <section class="janela-conteudo">
+                <h2 id="titulo-tech">Tecnologias e ferramentas</h2>
+                <ul class="tags" aria-labelledby="titulo-tech">
+                    <li class="tag html">HTML</li>
+                    <li class="tag csharp">C#</li>
+                    <li class="tag vscode">VS Code</li>
+                    <li class="tag js">JS JavaScript</li>
+                    <li class="tag figma">Figma</li>
+                    <li class="tag github">GitHub</li>
+                </ul>
+
+                <h2 id="titulo-exp">Experiência</h2>
+                <ul class="experiencia" aria-labelledby="titulo-exp">
+                    <li class="poppins-semibol">Desenvolvedora de Plugins (Projetos Autorais) — RPG Maker MZ</li>
+                    <li class="poppins-semibol">Pesquisadora em Robótica — SESI</li>
+                </ul>
+            </section>
+        </article>
+
+        <nav class="botoes" aria-label="Habilidades e certificados">
+            <a class="botao botao-destaque" href="#">Habilidades / Certificados</a>
+            <a class="botao botao-1" href="#">Cursinhos!</a>
+            <a class="botao botao-2" href="#">Fluência – Fundamentos da Inteligência Artificial</a>
+            <a class="botao botao-3" href="#">Ética na Inteligência Artificial</a>
+            <a class="botao botao-4" href="#">Por dentro da Segurança Cibernética</a>
+            <a class="botao botao-5" href="#">Excel Básico</a>
+        </nav>
+
+    </aside>
+
+
+
+
+</main>
+
+<section class="secao-projetos" aria-labelledby="titulo-projetos">
+
+    <header class="cabecalho-projetos">
+        <img src="Img/bgPRojetos.png" alt="Projetos" class="img-titulo-projetos">
+        <h2 id="titulo-projetos" class="projetotitulo poppins-bold">Projetos</h2>
+    </header>
+
+    <section class="timeline-projetos" aria-label="Lista de projetos">
+
+        <!-- Projeto 1 (Iframe à esquerda, texto à direita) -->
+        <article class="projeto-item">
+            <figure class="projeto-preview preview-verde">
+                <iframe 
+                    src="https://seu-link-do-projeto-1.com" 
+                    title="Prévia interativa do Projeto 1"
+                    loading="lazy">
+                </iframe>
+            </figure>
+
+            <span class="timeline-ponto" aria-hidden="true"></span>
+
+            <section class="projeto-info">
+                <a href="#" class="btn-ir btn-vermelho">Ir</a>
+                <h3>Nome Do projeto 1</h3>
+                <h4>Descrição</h4>
+                <p>Descrição do projeto 1 aqui.</p>
+                <h4>Tecnologias</h4>
+                <ul class="projeto-techs">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JS</li>
+                </ul>
+            </section>
+        </article>
+
+        <!-- Projeto 2 (Texto à esquerda, iframe à direita) -->
+        <article class="projeto-item projeto-invertido">
+            <figure class="projeto-preview preview-vermelho">
+                <iframe 
+                    src="https://seu-link-do-projeto-2.com" 
+                    title="Prévia interativa do Projeto 2"
+                    loading="lazy">
+                </iframe>
+            </figure>
+
+            <span class="timeline-ponto" aria-hidden="true"></span>
+
+            <section class="projeto-info">
+                <a href="#" class="btn-ir btn-verde">Ir</a>
+                <h3>Nome Do projeto 2</h3>
+                <h4>Descrição</h4>
+                <p>Descrição do projeto 2 aqui.</p>
+                <h4>Tecnologias</h4>
+                <ul class="projeto-techs">
+                    <li>C#</li>
+                    <li>Figma</li>
+                </ul>
+            </section>
+        </article>
+
+        <!-- Projeto 3 (Iframe à esquerda, texto à direita) -->
+        <article class="projeto-item">
+            <figure class="projeto-preview preview-verde">
+                <iframe 
+                    src="https://seu-link-do-projeto-3.com" 
+                    title="Prévia interativa do Projeto 3"
+                    loading="lazy">
+                </iframe>
+            </figure>
+
+            <span class="timeline-ponto" aria-hidden="true"></span>
+
+            <section class="projeto-info">
+                <a href="#" class="btn-ir btn-vermelho">Ir</a>
+                <h3>Nome Do projeto 3</h3>
+                <h4>Descrição</h4>
+                <p>Descrição do projeto 3 aqui.</p>
+                <h4>Tecnologias</h4>
+                <ul class="projeto-techs">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+            </section>
+        </article>
+
+        <!-- Projeto 4 (Texto à esquerda, iframe à direita) -->
+        <article class="projeto-item projeto-invertido">
+            <figure class="projeto-preview preview-vermelho">
+                <iframe 
+                    src="https://seu-link-do-projeto-4.com" 
+                    title="Prévia interativa do Projeto 4"
+                    loading="lazy">
+                </iframe>
+            </figure>
+
+            <span class="timeline-ponto" aria-hidden="true"></span>
+
+            <section class="projeto-info">
+                <a href="#" class="btn-ir btn-verde">Ir</a>
+                <h3>Nome Do projeto 4</h3>
+                <h4>Descrição</h4>
+                <p>Descrição do projeto 4 aqui.</p>
+                <h4>Tecnologias</h4>
+                <ul class="projeto-techs">
+                    <li>JS</li>
+                    <li>GitHub</li>
+                </ul>
+            </section>
+        </article>
+
+        <!-- Projeto 5 (Iframe à esquerda, texto à direita) -->
+        <article class="projeto-item">
+            <figure class="projeto-preview preview-verde">
+                <iframe 
+                    src="https://seu-link-do-projeto-5.com" 
+                    title="Prévia interativa do Projeto 5"
+                    loading="lazy">
+                </iframe>
+            </figure>
+
+            <span class="timeline-ponto" aria-hidden="true"></span>
+
+            <section class="projeto-info">
+                <a href="#" class="btn-ir btn-vermelho">Ir</a>
+                <h3>Nome Do projeto 5</h3>
+                <h4>Descrição</h4>
+                <p>Descrição do projeto 5 aqui.</p>
+                <h4>Tecnologias</h4>
+                <ul class="projeto-techs">
+                    <li>C#</li>
+                    <li>VS Code</li>
+                </ul>
+            </section>
+        </article>
+
+        <!-- Projeto 6 (Texto à esquerda, iframe à direita) -->
+        <article class="projeto-item projeto-invertido">
+            <figure class="projeto-preview preview-vermelho">
+                <iframe 
+                    src="https://seu-link-do-projeto-6.com" 
+                    title="Prévia interativa do Projeto 6"
+                    loading="lazy">
+                </iframe>
+            </figure>
+
+            <span class="timeline-ponto" aria-hidden="true"></span>
+
+            <section class="projeto-info">
+                <a href="#" class="btn-ir btn-verde">Ir</a>
+                <h3>Nome Do projeto 6</h3>
+                <h4>Descrição</h4>
+                <p>Descrição do projeto 6 aqui.</p>
+                <h4>Tecnologias</h4>
+                <ul class="projeto-techs">
+                    <li>HTML</li>
+                    <li>JS</li>
+                    <li>Figma</li>
+                </ul>
+            </section>
+        </article>
+
+    </section>
+
+</section>
+</body>
+</html>

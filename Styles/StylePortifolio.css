@@ -1,0 +1,905 @@
+:root {
+--verde-escuro: #2f6b3a;
+--verde-claro: #a6c957;
+--vermelho: #c0393b;
+--creme: #f8f1e0;
+--texto: #1c1c1c;
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: 'Poppins', sans-serif;
+}
+
+html,
+body {
+width: 100%;
+min-height: 100vh;
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+background: var(--verde-escuro) url('../img/FundoGrama.png') repeat center;
+}
+
+ul {
+list-style: none;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+/* TIPOGRAFIA (Classes utilitárias Poppins) */
+.poppins-thin {
+font-family: "Poppins", sans-serif;
+font-weight: 100;
+font-style: normal;
+}
+
+.poppins-extralight {
+font-family: "Poppins", sans-serif;
+font-weight: 200;
+font-style: normal;
+}
+
+.poppins-light {
+font-family: "Poppins", sans-serif;
+font-weight: 300;
+font-style: normal;
+}
+
+.poppins-regular {
+font-family: "Poppins", sans-serif;
+font-weight: 400;
+font-style: normal;
+}
+
+.poppins-medium {
+font-family: "Poppins", sans-serif;
+font-weight: 500;
+font-style: normal;
+}
+
+.poppins-semibold {
+font-family: "Poppins", sans-serif;
+font-weight: 600;
+font-style: normal;
+}
+
+.poppins-bold {
+font-family: "Poppins", sans-serif;
+font-weight: 700;
+font-style: normal;
+}
+
+.poppins-extrabold {
+font-family: "Poppins", sans-serif;
+font-weight: 800;
+font-style: normal;
+}
+
+.poppins-black {
+font-family: "Poppins", sans-serif;
+font-weight: 900;
+font-style: normal;
+}
+
+.poppins-thin-italic {
+font-family: "Poppins", sans-serif;
+font-weight: 100;
+font-style: italic;
+}
+
+.poppins-extralight-italic {
+font-family: "Poppins", sans-serif;
+font-weight: 200;
+font-style: italic;
+}
+
+.poppins-light-italic {
+font-family: "Poppins", sans-serif;
+font-weight: 300;
+font-style: italic;
+}
+
+.poppins-regular-italic {
+font-family: "Poppins", sans-serif;
+font-weight: 400;
+font-style: italic;
+}
+
+.poppins-medium-italic {
+font-family: "Poppins", sans-serif;
+font-weight: 500;
+font-style: italic;
+}
+
+.poppins-semibold-italic {
+font-family: "Poppins", sans-serif;
+font-weight: 600;
+font-style: italic;
+}
+
+.poppins-bold-italic {
+font-family: "Poppins", sans-serif;
+font-weight: 700;
+font-style: italic;
+}
+
+.poppins-extrabold-italic {
+font-family: "Poppins", sans-serif;
+font-weight: 800;
+font-style: italic;
+}
+
+.poppins-black-italic {
+font-family: "Poppins", sans-serif;
+font-weight: 900;
+font-style: italic;
+}
+
+/* 1. BASE MOBILE (0px até 379px) */
+/* --- Seção Perfil --- */
+main {
+width: 100%;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 22px;
+padding: 15px 0;
+}
+
+.ContainerSobreImg {
+width: 100%;
+aspect-ratio: 720 / 920;
+flex-shrink: 0;
+background: url('../img/FundoPapelPerfil.png') no-repeat;
+background-size: 100% 100%;
+}
+
+.conteudo-papel {
+width: 100%;
+height: 100%;
+padding: 16% 12% 12% 22%;
+display: flex;
+flex-direction: column;
+gap: 10px;
+transform: rotate(-13deg);
+overflow: hidden;
+}
+
+.topo-perfil {
+display: flex;
+align-items: flex-start;
+justify-content: space-between;
+gap: 8px;
+}
+
+.info-perfil {
+display: flex;
+flex-direction: column;
+padding: 16px;
+gap: 3px;
+padding-top: 12px;
+}
+
+.hello {
+font-size: 13px;
+font-weight: 600;
+color: var(--verde-escuro);
+text-align: right;
+}
+
+.info-perfil h1 {
+font-size: 26px;
+color: var(--vermelho);
+}
+
+.foto-perfil img {
+width: clamp(85px, 25vw, 120px);
+margin-left: -15px;
+}
+
+.bloco {
+display: flex;
+flex-direction: column;
+gap: 6px;
+}
+
+.titulo-sublinhado {
+font-size: 15px;
+color: #4a4a4a;
+border-bottom: 3px solid var(--verde-claro);
+padding-bottom: 3px;
+}
+
+.texto-sobre,
+.texto-area {
+font-size: 12px;
+line-height: 1.45;
+text-align: right;
+padding-right: 7px;
+border-right: 3px solid var(--verde-claro);
+}
+
+.bloco-area {
+align-items: flex-end;
+}
+
+.bloco-area .titulo-sublinhado {
+align-self: flex-end;
+}
+
+.ContainerDireita {
+width: 100%;
+max-width: 520px;
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+.janela {
+background: var(--verde-claro);
+border-radius: 10px;
+overflow: hidden;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.janela-barra {
+display: flex;
+gap: 5px;
+padding: 8px 10px;
+}
+
+.ponto {
+width: 9px;
+height: 9px;
+border-radius: 50%;
+}
+
+.vermelho {
+background: #c0393b;
+}
+
+.amarelo {
+background: #e8b630;
+}
+
+.verde {
+background: #4f8a3c;
+}
+
+.janela-conteudo {
+background: var(--creme);
+margin: 0 4px 4px;
+padding: 22px 16px;
+border-radius: 6px;
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.janela-conteudo h2 {
+font-size: 17px;
+color: var(--verde-escuro);
+}
+
+.tags {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+margin-bottom: 12px;
+}
+
+.tag {
+font-size: 12px;
+padding: 5px 8px;
+border-radius: 4px;
+color: white;
+font-weight: 600;
+}
+
+.tag.html {
+background: #1b7bc0;
+}
+
+.tag.csharp {
+background: #8a3fb5;
+}
+
+.tag.vscode,
+.tag.figma,
+.tag.github {
+background: #1f2a3a;
+}
+
+.tag.js {
+background: #f0d63a;
+color: #222;
+}
+
+.experiencia {
+display: flex;
+flex-direction: column;
+gap: 6px;
+}
+
+.experiencia li {
+font-size: 13px;
+line-height: 1.5;
+}
+
+.botoes {
+display: flex;
+flex-direction: column;
+gap: 14px;
+}
+
+.botao {
+width: 100%;
+padding: 12px 16px;
+font-size: 13px;
+font-weight: 600;
+text-align: center;
+border-radius: 16px;
+background: var(--creme);
+color: var(--texto);
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+transition: transform 0.2s;
+}
+
+.botao:hover {
+transform: translateY(-2px);
+}
+
+.botao-destaque {
+background: var(--vermelho);
+color: white;
+}
+
+/* --- Seção Projetos (GRID) --- */
+.secao-projetos {
+width: 100%;
+min-height: 100vh;
+padding: 35px 16px 70px;
+background: #9e7b5c url('../img/Frame.png') repeat center;
+background-size: cover;
+display: grid;
+grid-template-columns: 1fr;
+justify-items: center;
+align-content: start;
+gap: 32px;
+}
+
+.cabecalho-projetos {
+position: relative;
+display: grid;
+place-items: center;
+margin-bottom: 32px;
+}
+
+.img-titulo-projetos {
+grid-area: 1 / 1;
+width: 220px;
+height: auto;
+display: block;
+}
+
+.projetotitulo {
+grid-area: 1 / 1;
+z-index: 1;
+font-size: 26px;
+color: var(--texto);
+transform: rotate(-5deg);
+margin-top: 8px;
+}
+
+.timeline-projetos {
+position: relative;
+width: 100%;
+max-width: 520px;
+display: grid;
+grid-template-columns: 1fr;
+gap: 36px;
+}
+
+.timeline-projetos::before {
+content: "";
+position: absolute;
+top: 0;
+bottom: 0;
+left: 6px;
+width: 2px;
+background: var(--creme);
+}
+
+.projeto-item {
+display: grid;
+grid-template-columns: 14px 1fr;
+column-gap: 14px;
+row-gap: 14px;
+align-items: start;
+}
+
+.timeline-ponto {
+grid-column: 1;
+grid-row: 1;
+justify-self: center;
+margin-top: 8px;
+width: 12px;
+height: 12px;
+border-radius: 50%;
+background: var(--creme);
+z-index: 1;
+}
+
+.projeto-preview {
+grid-column: 2;
+grid-row: 1;
+width: 100%;
+height: 170px;
+border-radius: 16px;
+overflow: hidden;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.projeto-preview iframe {
+width: 100%;
+height: 100%;
+border: none;
+display: block;
+}
+
+.preview-verde {
+background: var(--verde-claro);
+}
+
+.preview-vermelho {
+background: var(--vermelho);
+}
+
+.projeto-info {
+grid-column: 2;
+grid-row: 2;
+display: grid;
+justify-items: start;
+gap: 5px;
+color: white;
+}
+
+.btn-ir {
+display: inline-block;
+padding: 3px 18px;
+font-size: 11px;
+font-weight: 600;
+color: white;
+border-radius: 12px;
+margin-bottom: 4px;
+transition: transform 0.2s;
+}
+
+.btn-ir:hover {
+transform: translateY(-2px);
+}
+
+.btn-vermelho {
+background: var(--vermelho);
+}
+
+.btn-verde {
+background: var(--verde-claro);
+}
+
+.projeto-info h3 {
+font-size: 19px;
+font-weight: 700;
+line-height: 1.2;
+}
+
+.projeto-info h4 {
+font-size: 14px;
+font-weight: 600;
+margin-top: 4px;
+}
+
+.projeto-info p {
+font-size: 11px;
+line-height: 1.45;
+word-break: break-word;
+}
+
+.projeto-techs {
+display: flex;
+flex-wrap: wrap;
+gap: 6px;
+margin-top: 2px;
+}
+
+.projeto-techs li {
+font-size: 11px;
+font-weight: 600;
+padding: 2px 8px;
+border-radius: 4px;
+background: rgba(255, 255, 255, 0.2);
+}
+
+/* 2. CELULARES PEQUENOS (min-width: 380px) */
+@media (min-width: 380px) {
+.conteudo-papel {
+padding: 15% 11% 11% 21%;
+gap: 8px;
+}
+
+.info-perfil h1 {
+font-size: 23px;
+}
+
+.foto-perfil img {
+width: 82px;
+}
+
+.hello {
+font-size: 12px;
+}
+
+.titulo-sublinhado {
+font-size: 14px;
+}
+
+.texto-sobre,
+.texto-area {
+background-color: var(--creme);
+border-radius: 13px;
+font-size: 11px;
+}
+
+/* Projetos */
+.img-titulo-projetos {
+width: 245px;
+}
+
+.projetotitulo {
+font-size: 29px;
+}
+
+.projeto-preview {
+height: 190px;
+}
+
+.projeto-info h3 {
+font-size: 20px;
+}
+
+.projeto-info p {
+font-size: 12px;
+}
+
+}
+
+/* 3. CELULARES E TABLETS (min-width: 600px) */
+@media (min-width: 600px) {
+table {
+width: 100%;
+border-collapse: separate;
+border-spacing: 0 8px;
+}
+
+th,
+td {
+padding: 12px 15px;
+line-height: 1.6;
+text-align: left;
+vertical-align: middle;
+overflow-wrap: break-word;
+}
+
+th {
+font-weight: 600;
+}
+
+td {
+font-size: 14px;
+}
+
+}
+
+/* 4. TABLETS (min-width: 768px) */
+@media (min-width: 768px) {
+main {
+padding: 35px 20px;
+gap: 32px;
+}
+
+.ContainerSobreImg {
+max-width: 720px;
+}
+
+.conteudo-papel {
+padding: 18% 13% 13% 23%;
+gap: 16px;
+}
+
+.info-perfil h1 {
+font-size: 32px;
+}
+
+.foto-perfil img {
+width: 140px;
+}
+
+.hello {
+font-size: 15px;
+}
+
+.titulo-sublinhado {
+font-size: 18px;
+}
+
+.texto-sobre,
+.texto-area {
+font-size: 13px;
+}
+
+.ContainerDireita {
+max-width: 600px;
+gap: 24px;
+}
+
+.janela-conteudo {
+padding: 25px 20px;
+}
+
+.janela-conteudo h2 {
+font-size: 19px;
+}
+
+.tag {
+font-size: 13px;
+}
+
+.experiencia li {
+font-size: 14px;
+}
+
+.botao {
+font-size: 14px;
+}
+
+th,
+td {
+padding: 16px 20px;
+font-size: 15px;
+}
+
+/* Projetos Tablet (Grid 3 colunas) */
+.secao-projetos {
+padding: 50px 30px 90px;
+gap: 40px;
+}
+
+.img-titulo-projetos {
+width: 300px;
+}
+
+.projetotitulo {
+font-size: 36px;
+margin-top: 10px;
+}
+
+.timeline-projetos {
+max-width: 720px;
+gap: 60px;
+}
+
+.timeline-projetos::before {
+left: 50%;
+transform: translateX(-50%);
+}
+
+.projeto-item {
+grid-template-columns: 1fr 14px 1fr;
+column-gap: 24px;
+row-gap: 0;
+align-items: center;
+}
+
+.projeto-preview {
+grid-column: 1;
+grid-row: 1;
+height: 200px;
+}
+
+.timeline-ponto {
+grid-column: 2;
+grid-row: 1;
+margin-top: 0;
+align-self: center;
+}
+
+.projeto-info {
+grid-column: 3;
+grid-row: 1;
+}
+
+.projeto-invertido .projeto-preview {
+grid-column: 3;
+}
+
+.projeto-invertido .projeto-info {
+grid-column: 1;
+justify-items: end;
+text-align: right;
+}
+
+.projeto-invertido .projeto-techs {
+justify-content: flex-end;
+}
+
+}
+
+/* 5. COMPUTADORES (min-width: 1150px) */
+@media (min-width: 1150px) {
+main {
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+gap: 40px;
+padding: 40px 30px;
+}
+
+.ContainerSobreImg {
+width: 720px;
+height: 920px;
+aspect-ratio: auto;
+}
+
+.conteudo-papel {
+padding: 145px 115px 110px 170px;
+gap: 22px;
+}
+
+.info-perfil {
+padding-top: 28px;
+}
+
+.info-perfil h1 {
+font-size: 38px;
+}
+
+.hello {
+font-size: 16px;
+}
+
+.foto-perfil {
+margin-right: 25px;
+}
+
+.foto-perfil img {
+width: 165px;
+margin-left: -60px;
+}
+
+.titulo-sublinhado {
+font-size: 17px;
+}
+
+.texto-sobre,
+.texto-area {
+font-size: 13px;
+line-height: 1.6;
+}
+
+.ContainerDireita {
+flex: 1;
+width: auto;
+max-width: 380px;
+padding-top: 30px;
+}
+
+.janela-conteudo {
+padding: 28px 18px 24px;
+}
+
+.janela-conteudo h2 {
+font-size: 16px;
+}
+
+.tag {
+font-size: 10px;
+padding: 3px 7px;
+}
+
+.experiencia li {
+font-size: 12px;
+}
+
+.botao {
+width: auto;
+align-self: flex-start;
+font-size: 12px;
+padding: 10px 22px;
+}
+
+.botao-1,
+.botao-2,
+.botao-3,
+.botao-4,
+.botao-5 {
+align-self: flex-end;
+}
+
+.botao-1 {
+margin-right: 10px;
+}
+
+.botao-2 {
+margin-right: -40px;
+}
+
+.botao-3 {
+margin-right: -20px;
+}
+
+.botao-4 {
+margin-right: -30px;
+}
+
+.botao-5 {
+margin-right: -10px;
+}
+
+.botao-destaque {
+margin-left: 30px;
+border-radius: 20px 20px 4px 20px;
+}
+
+/* Projetos Desktop */
+.secao-projetos {
+padding: 60px 40px 120px;
+gap: 50px;
+}
+
+.img-titulo-projetos {
+width: 340px;
+}
+
+.projetotitulo {
+font-size: 42px;
+margin-top: 12px;
+}
+
+.timeline-projetos {
+max-width: 960px;
+gap: 80px;
+}
+
+.projeto-item {
+column-gap: 38px;
+}
+
+.projeto-preview {
+height: 245px;
+}
+
+.btn-ir {
+font-size: 12px;
+padding: 4px 24px;
+}
+
+.projeto-info h3 {
+font-size: 23px;
+}
+
+.projeto-info h4 {
+font-size: 16px;
+}
+
+.projeto-info p {
+font-size: 12px;
+}
+
+}

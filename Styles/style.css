@@ -1,0 +1,14 @@
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #bc4749; }
+::-webkit-scrollbar-thumb {
+  background: rgba(167,201,87,1.00);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover { background: #a7c957; }
+
+/* Firefox */
+* {
+  scrollbar-color: rgba(167,201,87,1.00) #bc4749;
+  scrollbar-width: auto;
+}
