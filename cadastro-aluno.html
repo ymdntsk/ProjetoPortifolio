@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Styles/StyleGrid.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Cadastrar aluno</title>
+</head>
+<body class="centro">
+    <form class="caixa larga" action="" method="post">
+        <h1>Novo aluno</h1>
+
+        <section class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite o nome" required>
+        </section>
+
+        <section class="campo">
+            <label for="sobre">Sobre</label>
+            <textarea id="sobre" name="sobre" placeholder="Fale um pouco sobre você" required></textarea>
+        </section>
+
+        <section class="campo">
+            <label for="areaDeAtuacao">Área de atuação</label>
+            <input type="text" id="areaDeAtuacao" name="areaDeAtuacao" placeholder="Ex: Desenvolvimento Web" required>
+        </section>
+
+        <section class="campo">
+            <label for="experiencia">Experiência</label>
+            <textarea id="experiencia" name="experiencia" placeholder="Conte suas experiências" required></textarea>
+        </section>
+
+        <section class="campo">
+            <label for="tecnologia">Tecnologias</label>
+            <input type="text" id="tecnologia" name="tecnologia" placeholder="Ex: HTML, CSS, C#" required>
+        </section>
+
+        <section class="campo">
+            <label for="habilidadesCertificados">Habilidades e certificados</label>
+            <textarea id="habilidadesCertificados" name="habilidadesCertificados" placeholder="Ex: Inglês intermediário, curso de Git" required></textarea>
+        </section>
+
+        <section class="campo">
+            <label for="ferramentas">Ferramentas</label>
+            <input type="text" id="ferramentas" name="ferramentas" placeholder="Ex: VS Code, Figma, GitHub" required>
+        </section>
+
+        <section class="campo">
+            <label for="turmaId">Turma</label>
+            <select id="turmaId" name="turmaId">
+                <option value="">Sem turma</option>
+                <option value="1" selected>1DTM</option>
+
+            </select>
+        </section>
+
+        <section class="botoes">
+            <a class="btn-sec" href="alunos.html">Voltar</a>
+            <button class="btn" type="submit">Cadastrar</button>
+        </section>
+    </form>
+</body>
+</html>

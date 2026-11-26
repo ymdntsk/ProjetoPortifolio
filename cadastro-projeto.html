@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Styles/StyleGrid.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Cadastrar projeto</title>
+</head>
+<body class="centro">
+    <form class="caixa" action="" method="post">
+        <h1>Novo projeto</h1>
+
+        <input type="hidden" name="alunoId" value="1">
+
+        <section class="campo">
+            <label for="titulo">Título</label>
+            <input type="text" id="titulo" name="titulo" placeholder="Nome do projeto" required>
+        </section>
+
+        <section class="campo">
+            <label for="descricao">Descrição</label>
+            <textarea id="descricao" name="descricao" placeholder="Fale sobre o projeto" required></textarea>
+        </section>
+
+        <section class="campo">
+            <label for="tecnologias">Tecnologias utilizadas</label>
+            <input type="text" id="tecnologias" name="tecnologiasUtilizadas" placeholder="Ex: HTML, CSS, C#" required>
+        </section>
+
+        <section class="campo">
+            <label for="link">Link de acesso</label>
+            <input type="url" id="link" name="linkDeAcesso" placeholder="https://..." required>
+        </section>
+
+        <section class="campo">
+            <label for="imagemVideo">Imagem ou vídeo (link)</label>
+            <input type="url" id="imagemVideo" name="imagemVideo" placeholder="https://..." required>
+        </section>
+
+        <section class="botoes">
+            <a class="btn-sec" href="alunos.html">Voltar</a>
+            <button class="btn" type="submit">Cadastrar</button>
+        </section>
+    </form>
+</body>
+</html>

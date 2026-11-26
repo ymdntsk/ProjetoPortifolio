@@ -1,3 +1,10 @@
+:root {
+    --fundo: #2A273F;
+    --cartao: #393757;
+    --azul: #73A7C0;
+    --claro: #DEDEE3;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -6,9 +13,8 @@
 }
 
 body {
-    /* Fundo claro usando o creme da paleta */
-    background-color: #F2E8CF;
-    color: #386641;
+    background-color: var(--fundo);
+    color: var(--claro);
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -17,13 +23,12 @@ body {
 }
 
 form {
-    /* Cartão branco sólido e limpo, sem sombra e sem transparência */
-    background-color: #ffffff;
+    background-color: var(--cartao);
     padding: 40px 32px;
     width: 100%;
     max-width: 380px;
     border-radius: 16px;
-    border: 2px solid #A7C957;
+    border: 2px solid var(--azul);
     display: flex;
     flex-direction: column;
     gap: 18px;
@@ -33,7 +38,7 @@ h1 {
     text-align: center;
     font-size: 26px;
     font-weight: 700;
-    color: #386641;
+    color: var(--claro);
     margin-bottom: 4px;
 }
 
@@ -46,29 +51,28 @@ h1 {
 label {
     font-size: 13px;
     font-weight: 500;
-    color: #386641;
+    color: var(--claro);
 }
 
 input[type="text"],
 input[type="password"] {
     padding: 12px 14px;
-    background-color: #faf6ec;
-    color: #386641;
-    border: 1.5px solid #A7C957;
+    background-color: var(--fundo);
+    color: var(--claro);
+    border: 1.5px solid var(--cartao);
     border-radius: 10px;
     font-size: 15px;
-    transition: border-color 0.2s, background-color 0.2s;
+    transition: border-color 0.2s;
 }
 
 input::placeholder {
-    color: #6A994E;
+    color: var(--azul);
     opacity: 0.7;
 }
 
 input:focus {
     outline: none;
-    background-color: #ffffff;
-    border-color: #386641;
+    border-color: var(--azul);
 }
 
 .lembrar {
@@ -76,12 +80,12 @@ input:focus {
     align-items: center;
     gap: 8px;
     font-size: 13px;
-    color: #6A994E;
+    color: var(--azul);
     cursor: pointer;
 }
 
 .lembrar input {
-    accent-color: #6A994E;
+    accent-color: var(--azul);
     width: 16px;
     height: 16px;
     cursor: pointer;
@@ -89,8 +93,8 @@ input:focus {
 
 button {
     padding: 13px;
-    background-color: #6A994E;
-    color: #F2E8CF;
+    background-color: var(--azul);
+    color: var(--fundo);
     border: none;
     border-radius: 10px;
     font-size: 15px;
@@ -101,17 +105,18 @@ button {
 }
 
 button:hover {
-    background-color: #386641;
+    background-color: var(--claro);
 }
 
 a {
     text-align: center;
     font-size: 13px;
     font-weight: 500;
-    color: #BC4749;
+    color: var(--azul);
     text-decoration: none;
 }
 
 a:hover {
+    color: var(--claro);
     text-decoration: underline;
 }
