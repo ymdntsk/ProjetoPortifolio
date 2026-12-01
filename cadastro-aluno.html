@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <title>Cadastrar aluno</title>
 </head>
+
 <body class="centro">
     <form class="caixa larga" action="" method="post">
         <h1>Novo aluno</h1>
@@ -40,7 +42,8 @@
 
         <section class="campo">
             <label for="habilidadesCertificados">Habilidades e certificados</label>
-            <textarea id="habilidadesCertificados" name="habilidadesCertificados" placeholder="Ex: Inglês intermediário, curso de Git" required></textarea>
+            <textarea id="habilidadesCertificados" name="habilidadesCertificados"
+                placeholder="Ex: Inglês intermediário, curso de Git" required></textarea>
         </section>
 
         <section class="campo">
@@ -56,11 +59,13 @@
 
             </select>
         </section>
-
         <section class="botoes">
             <a class="btn-sec" href="alunos.html">Voltar</a>
-            <button class="btn" type="submit" onclick="window.location.href = 'alunos.html'">Cadastrar</button>
+            <button class="btn" type="button" onclick="cadastrarAluno()">Cadastrar</button>
         </section>
     </form>
+    <script src="script.js"></script>
 </body>
+</body>
+
 </html>
