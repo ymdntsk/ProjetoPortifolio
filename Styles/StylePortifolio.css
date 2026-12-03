@@ -20,7 +20,7 @@ min-height: 100vh;
 margin: 0;
 padding: 0;
 overflow-x: hidden;
-background: var(--verde-escuro) url('../img/FundoGrama.png') repeat center;
+background: var(--verde-escuro) url('../Img/FundoGrama.png') repeat center;
 }
 
 ul {
@@ -157,7 +157,7 @@ padding: 15px 0;
 width: 100%;
 aspect-ratio: 720 / 920;
 flex-shrink: 0;
-background: url('../img/FundoPapelPerfil.png') no-repeat;
+background: url('../Img/FundoPapelPerfil.png') no-repeat;
 background-size: 100% 100%;
 }
 
@@ -368,7 +368,7 @@ min-height: 100vh;
 padding: 35px 16px 70px;
 border-radius: 13px;
 border: 4px solid #785d46;
-background: #9e7b5c url('../img/Frame.png') repeat center;
+background: #9e7b5c url('../Img/Frame.png') repeat center;
 background-size: cover;
 display: grid;
 grid-template-columns: 1fr;

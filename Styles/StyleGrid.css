@@ -262,3 +262,32 @@ body.centro {
     outline: none;
     border-color: var(--azul);
 }
+
+.acoes {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.btn-editar, .btn-deletar {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 14px;
+    transition: opacity 0.2s;
+}
+
+.btn-editar {
+    background-color: #f39c12; /* Laranja/Amarelo */
+}
+
+.btn-deletar {
+    background-color: #e74c3c; /* Vermelho */
+}
+
+.btn-editar:hover, .btn-deletar:hover {
+    opacity: 0.85;
+}
